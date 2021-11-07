@@ -30,4 +30,9 @@ abc -liberty cmos_cells.lib
 splitnets -ports; opt
 ```
 
+指令還有很多，這些指令的意義，請參考 Yosys Documentation
+
+* https://yosyshq.net/yosys/documentation.html
+
+
 
